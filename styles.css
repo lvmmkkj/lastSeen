@@ -1,0 +1,23 @@
+.vc-ls-content { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
+.vc-ls-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.vc-ls-stat { display: flex; flex-direction: column; padding: 10px; border-radius: 8px; background: var(--background-secondary); }
+.vc-ls-stat-value { color: var(--text-normal); font-size: 18px; font-weight: 700; }
+.vc-ls-stat-label, .vc-ls-note, .vc-ls-day, .vc-ls-value { color: var(--text-muted); font-size: 12px; }
+.vc-ls-section { display: flex; flex-direction: column; gap: 6px; }
+.vc-ls-title { color: var(--header-secondary); font-size: 12px; font-weight: 700; text-transform: uppercase; }
+.vc-ls-chart { display: flex; align-items: flex-end; gap: 4px; height: 110px; padding: 8px; border-radius: 8px; background: var(--background-secondary); }
+.vc-ls-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; flex: 1; height: 100%; gap: 4px; }
+.vc-ls-bar { width: 100%; min-height: 2px; border-radius: 3px 3px 0 0; background: var(--brand-500); }
+.vc-ls-row { display: grid; grid-template-columns: 1fr 2fr 60px; align-items: center; gap: 8px; }
+.vc-ls-name { color: var(--text-normal); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vc-ls-track { height: 8px; border-radius: 4px; background: var(--background-modifier-accent); overflow: hidden; }
+.vc-ls-fill { height: 100%; background: var(--brand-500); }
+.vc-ls-value { text-align: right; }
+.vc-ls-item { display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 8px; background: var(--background-secondary); }
+.vc-ls-avatar { width: 32px; height: 32px; border-radius: 50%; }
+.vc-ls-body { flex: 1; min-width: 0; display: flex; flex-direction: column; color: var(--text-normal); font-size: 14px; }
+.vc-ls-sub { color: var(--text-muted); font-size: 12px; }
+.vc-ls-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.vc-ls-big { color: var(--text-normal); font-size: 18px; font-weight: 700; }
+.vc-ls-btn { padding: 6px 12px; border-radius: 4px; background: var(--brand-500); color: #fff; }
+.vc-ls-search { padding: 8px 10px; border: 1px solid var(--border-subtle); border-radius: 6px; background: var(--background-tertiary, var(--background-primary)); color: var(--text-normal); }
