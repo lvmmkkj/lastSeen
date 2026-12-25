@@ -32,3 +32,8 @@ Plugins de terceiros exigem o Vencord compilado do código-fonte ([guia oficial]
 ---
 
 Made by **lucas.vmm** with help from Claude Code. More plugins: [github.com/lvmmkkj](https://github.com/lvmmkkj). Licensed under [GPL-3.0](LICENSE).
+
+---
+
+<!-- assinatura -->
+Feito por **Lucas Vinicius de Moura Medeiros** ([lvmmkkj](https://github.com/lvmmkkj) · yngs_ · yngskkj · yangss666 · lucas.vmm) · [yngs.dev](https://yngs.dev)
